@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animated Portfolio — Your Name</title>
+
+  <!-- Google Fonts: Playfair Display (elegant), Montserrat (bold), Poppins (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="mark">RH</div>
+    <div>
+      <h1>Radhe Hirapara</h1>
+      <div style="font-size:12px;color:var(--muted)">Frontend Developer • Designer</div>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero container">
+    <div class="left">
+      <div class="eyebrow">Hello — I build interfaces</div>
+      <h2 class="title">Elegant interfaces, delightful experiences</h2>
+      <h3 class="subtitle">I build Portfolio</h3>
+      <p>I'm a front-end developer who loves creating interactive, accessible, and beautiful web experiences. I use animations, micro-interactions and clean code to bring ideas to life.</p>
+
+      <a class="cta pulse" id="cta">Get in touch</a>
+    </div>
+
+    <div class="right">
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="hero image">
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-title">
+        <h3>Portfolio</h3>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="grid-3">
+        <!-- 6 project cards -->
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project One</h4>
+            <p>React app • UI/UX</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project One</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">A modern SPA with animated transitions and state management.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project Two</h4>
+            <p>Branding • Landing Page</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project Two</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">A promotional landing page with micro-interactions.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project Three</h4>
+            <p>eCommerce • Animation</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project Three</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">Interactive product grid with polished hover effects.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project Four</h4>
+            <p>Dashboard • DataViz</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project Four</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">Data-driven dashboard with smooth transitions.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project Five</h4>
+            <p>Mobile App • Prototyping</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project Five</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">Prototype with gestures and animated flow.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project">
+          <div class="meta">
+            <h4>Project Six</h4>
+            <p>Animation • Interaction</p>
+          </div>
+          <div class="slide">
+            <h4 style="margin:0">Project Six</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">Small experiments with CSS and SVG animations.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title"><h3>Services</h3></div>
+      <div class="services">
+        <div class="service">
+          <div class="icon">🎨</div>
+          <h4 style="margin:0">UI/UX Design</h4>
+          <p style="color:var(--muted);margin:0">Design systems, wireframes & prototypes.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">💻</div>
+          <h4 style="margin:0">Front-end Dev</h4>
+          <p style="color:var(--muted);margin:0">React, accessibility, animation.</p>
+        </div>
+
+        <div class="service">
+          <div class="icon">⚡</div>
+          <h4 style="margin:0">Performance</h4>
+          <p style="color:var(--muted);margin:0">Optimization & best practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title"><h3>Testimonials</h3></div>
+      <div class="testimonials" id="testimonials">
+        <div class="testimonial">"Amazing work — delivered ahead of time and polished to perfection." — Client A</div>
+        <div class="testimonial">"Highly communicative and thoughtful with design decisions." — Client B</div>
+        <div class="testimonial">"Converted our product into something users actually enjoy using." — Client C</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title"><h3>Contact</h3></div>
+      <form id="contactForm" onsubmit="return false">
+        <input type="text" id="name" placeholder="Your name" />
+        <input type="email" id="email" placeholder="Email address" />
+        <textarea id="message" rows="6" placeholder="Message"></textarea>
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="btn" id="submitBtn">Send message</button>
+          <div style="color:var(--muted);font-size:14px">Or email: <u>you@domain.com</u></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div style="color:var(--muted)">© <span id="year"></span> Your Name</div>
+  <div class="social">
+    <div class="sicon"></div>
+    <div class="sicon"></div>
+    <div class="sicon"></div>
+  </div>
+</footer>
+
+
+</body>
+</html>
